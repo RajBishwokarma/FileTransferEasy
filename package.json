@@ -1,0 +1,23 @@
+{
+  "name": "filetransfereasy",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev1": "nodemon server.mjs",
+    "dev": "browser-sync start --proxy localhost:5000 --port 3000 --listen 0.0.0.0 --files \"views/**/*.html, public/**/*, server.js\" --reload-delay 500",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "express": "^5.2.1",
+    "socket.io": "^4.8.3"
+  },
+  "devDependencies": {
+    "browser-sync": "^3.0.4"
+  }
+}
